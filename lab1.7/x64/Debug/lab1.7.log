@@ -1,0 +1,6 @@
+﻿  Fraction.cpp
+D:\Coding\OOP\lab1.7\lab1.7\Fraction.cpp(52,24): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+D:\Coding\OOP\lab1.7\lab1.7\Fraction.cpp(53,32): warning C4244: 'initializing': conversion from 'double' to 'unsigned short', possible loss of data
+  main.cpp
+  Generating Code...
+  lab1.7.vcxproj -> D:\Coding\OOP\lab1.7\x64\Debug\lab1.7.exe
